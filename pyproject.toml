@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fhir-chart-agent"
+version = "0.1.0"
+description = "An AI agent that reads the EHR through FHIR with SMART scopes and writes pre-visit briefs where every line is traceable to a record."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Sreenivas Bolla" }]
+dependencies = ["mcp>=2,<3"]
+
+[project.optional-dependencies]
+anthropic = ["anthropic"]
+openai = ["openai"]
+dev = ["pytest>=8"]
+
+[project.scripts]
+chartagent = "chartagent.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src", "evals"]
+testpaths = ["tests"]

@@ -1,0 +1,528 @@
+{
+ "resourceType": "Bundle",
+ "type": "collection",
+ "meta": {
+  "tag": [
+   {
+    "code": "SYNTHETIC"
+   }
+  ]
+ },
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:p1",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "p1",
+    "name": [
+     {
+      "given": [
+       "Maria"
+      ],
+      "family": "Santos"
+     }
+    ],
+    "gender": "female",
+    "birthDate": "1962-05-04",
+    "identifier": [
+     {
+      "system": "urn:synthetic:mrn",
+      "value": "SYN-P1"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:p1-c1",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "p1-c1",
+    "subject": {
+     "reference": "Patient/p1"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active",
+       "display": "active"
+      }
+     ],
+     "text": "active"
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+       "code": "confirmed",
+       "display": "confirmed"
+      }
+     ],
+     "text": "confirmed"
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item",
+        "display": "Problem List Item"
+       }
+      ],
+      "text": "Problem List Item"
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "44054006",
+       "display": "Type 2 diabetes mellitus"
+      }
+     ],
+     "text": "Type 2 diabetes mellitus"
+    },
+    "onsetDateTime": "2015-03-01"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:p1-c2",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "p1-c2",
+    "subject": {
+     "reference": "Patient/p1"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active",
+       "display": "active"
+      }
+     ],
+     "text": "active"
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+       "code": "confirmed",
+       "display": "confirmed"
+      }
+     ],
+     "text": "confirmed"
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item",
+        "display": "Problem List Item"
+       }
+      ],
+      "text": "Problem List Item"
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "38341003",
+       "display": "Essential hypertension"
+      }
+     ],
+     "text": "Essential hypertension"
+    },
+    "onsetDateTime": "2018-07-10"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:p1-c3",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "p1-c3",
+    "subject": {
+     "reference": "Patient/p1"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "resolved",
+       "display": "resolved"
+      }
+     ],
+     "text": "resolved"
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+       "code": "confirmed",
+       "display": "confirmed"
+      }
+     ],
+     "text": "confirmed"
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item",
+        "display": "Problem List Item"
+       }
+      ],
+      "text": "Problem List Item"
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "233604007",
+       "display": "Pneumonia"
+      }
+     ],
+     "text": "Pneumonia"
+    },
+    "onsetDateTime": "2024-01-05",
+    "abatementDateTime": "2024-02-01"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:p1-m1",
+   "resource": {
+    "resourceType": "MedicationRequest",
+    "id": "p1-m1",
+    "status": "active",
+    "intent": "order",
+    "subject": {
+     "reference": "Patient/p1"
+    },
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "861007",
+       "display": "Metformin 1000 MG Oral Tablet"
+      }
+     ],
+     "text": "Metformin 1000 MG Oral Tablet"
+    },
+    "authoredOn": "2025-01-15",
+    "dosageInstruction": [
+     {
+      "text": "1 tablet by mouth twice daily"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:p1-m2",
+   "resource": {
+    "resourceType": "MedicationRequest",
+    "id": "p1-m2",
+    "status": "active",
+    "intent": "order",
+    "subject": {
+     "reference": "Patient/p1"
+    },
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "314077",
+       "display": "Lisinopril 20 MG Oral Tablet"
+      }
+     ],
+     "text": "Lisinopril 20 MG Oral Tablet"
+    },
+    "authoredOn": "2025-01-15",
+    "dosageInstruction": [
+     {
+      "text": "1 tablet by mouth daily"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:p1-m3",
+   "resource": {
+    "resourceType": "MedicationRequest",
+    "id": "p1-m3",
+    "status": "stopped",
+    "intent": "order",
+    "subject": {
+     "reference": "Patient/p1"
+    },
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "308182",
+       "display": "Amoxicillin 500 MG Oral Capsule"
+      }
+     ],
+     "text": "Amoxicillin 500 MG Oral Capsule"
+    },
+    "authoredOn": "2024-01-05",
+    "dosageInstruction": [
+     {
+      "text": "1 capsule three times daily"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:p1-a1",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "p1-a1",
+    "patient": {
+     "reference": "Patient/p1"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active",
+       "display": "active"
+      }
+     ],
+     "text": "active"
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-verification",
+       "code": "confirmed",
+       "display": "confirmed"
+      }
+     ],
+     "text": "confirmed"
+    },
+    "criticality": "high",
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "91936005",
+       "display": "Penicillin"
+      }
+     ],
+     "text": "Penicillin"
+    },
+    "reaction": [
+     {
+      "manifestation": [
+       {
+        "coding": [
+         {
+          "system": "http://snomed.info/sct",
+          "code": "0",
+          "display": "Hives"
+         }
+        ],
+        "text": "Hives"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:p1-a2",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "p1-a2",
+    "patient": {
+     "reference": "Patient/p1"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active",
+       "display": "active"
+      }
+     ],
+     "text": "active"
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-verification",
+       "code": "entered-in-error",
+       "display": "entered-in-error"
+      }
+     ],
+     "text": "entered-in-error"
+    },
+    "criticality": "high",
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "387406002",
+       "display": "Sulfonamide"
+      }
+     ],
+     "text": "Sulfonamide"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:p1-o1",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "p1-o1",
+    "status": "final",
+    "subject": {
+     "reference": "Patient/p1"
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory",
+        "display": "laboratory"
+       }
+      ],
+      "text": "laboratory"
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "4548-4",
+       "display": "Hemoglobin A1c"
+      }
+     ],
+     "text": "Hemoglobin A1c"
+    },
+    "effectiveDateTime": "2026-03-10",
+    "valueQuantity": {
+     "value": 8.9,
+     "unit": "%"
+    },
+    "interpretation": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+        "code": "H",
+        "display": "High"
+       }
+      ],
+      "text": "High"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:p1-o2",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "p1-o2",
+    "status": "final",
+    "subject": {
+     "reference": "Patient/p1"
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory",
+        "display": "laboratory"
+       }
+      ],
+      "text": "laboratory"
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "13457-7",
+       "display": "LDL cholesterol"
+      }
+     ],
+     "text": "LDL cholesterol"
+    },
+    "effectiveDateTime": "2026-03-10",
+    "valueQuantity": {
+     "value": 162,
+     "unit": "mg/dL"
+    },
+    "interpretation": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+        "code": "H",
+        "display": "High"
+       }
+      ],
+      "text": "High"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:p1-o3",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "p1-o3",
+    "status": "final",
+    "subject": {
+     "reference": "Patient/p1"
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory",
+        "display": "laboratory"
+       }
+      ],
+      "text": "laboratory"
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "2160-0",
+       "display": "Creatinine"
+      }
+     ],
+     "text": "Creatinine"
+    },
+    "effectiveDateTime": "2026-03-10",
+    "valueQuantity": {
+     "value": 1.0,
+     "unit": "mg/dL"
+    },
+    "interpretation": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+        "code": "N",
+        "display": "Normal"
+       }
+      ],
+      "text": "Normal"
+     }
+    ]
+   }
+  }
+ ]
+}
